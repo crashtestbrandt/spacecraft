@@ -1,0 +1,23 @@
+# Opts this repository in to donated work from clank@home.
+# Format: https://github.com/crashtestbrandt/clankathome/blob/main/docs/manifest.md
+# Delete this file to opt out.
+schema = 1
+
+[project]
+summary = "A 2D top-down RTS demo. Godot 4.7 .NET (C#), Windows-only for now"
+contact = "@crashtestbrandt"
+
+[policy]
+max_open_prs = 1
+claim_ttl_hours = 24
+max_attempts = 2
+
+[agent]
+instructions = """
+CLAUDE.md is the authority on this repository; read it first. The game is C#, not GDScript, and its tooling runs
+on Windows only, so do not try to build or run it elsewhere: review by reading the code.
+Write as short bullets, stating plainly what you found.
+"""
+
+# Reviews only. Fixes are off until the build can be checked on a donor's machine.
+[work.review]
